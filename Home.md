@@ -1,0 +1,19 @@
+<div data-block-id="4d666ecc-348f-4d99-8ffc-ef486da3825e" class="notion-selectable notion-table-block" style="outline: 0px; box-sizing: border-box; color: rgb(55, 53, 47); font-family: ui-sans-serif, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Helvetica, &quot;Apple Color Emoji&quot;, Arial, sans-serif, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; caret-color: rgb(55, 53, 47); background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; width: 1440px; max-width: 1440px; margin-top: 1px; margin-bottom: 1px; align-self: center;"><div contenteditable="false" data-content-editable-void="true" style="outline: 0px; box-sizing: border-box; -webkit-tap-highlight-color: transparent; color: inherit; fill: inherit; position: relative; display: flex;"><div class="notion-scroller horizontal" style="outline: 0px; box-sizing: border-box; flex-grow: 1; margin-left: -8px; z-index: 1; overflow: auto hidden; margin-right: 0px; margin-bottom: 0px;"><div style="outline: 0px; box-sizing: border-box; padding-left: 366px; padding-right: 366px;"><div data-block-id="4d666ecc-348f-4d99-8ffc-ef486da3825e" class="notion-selectable notion-table-block" style="outline: 0px; box-sizing: border-box; width: 716px; position: relative; align-self: center;"><div style="outline: 0px; box-sizing: border-box; display: flex;"><div style="outline: 0px; box-sizing: border-box; padding: 8px 18px 18px 8px;"><div data-block-id="4d666ecc-348f-4d99-8ffc-ef486da3825e" class="notion-selectable notion-table-block notion-table-tbody-selectable" style="outline: 0px; box-sizing: border-box; position: relative;"><div style="outline: 0px; box-sizing: border-box;">
+
+기능 | URI | HTTP Method | Request | Response
+-- | -- | -- | -- | --
+회원가입 | /users/signup | POST | { "username":"abc", "email":"example@email.com", "password":"1234" } |  
+로그인 | /users/login | POST | { "email":"example@email.com", "password":"1234" } |  
+로그아웃 | /users/logout | GET |   |  
+  |   |   |   |  
+가게 검색 |   |   |   |  
+가게 전체 조회 |   |   |   |  
+가게 메뉴 조회 |   |   |   | {  }
+  |   |   |   |  
+가게 등록 |   |   |   |  
+메뉴 등록 |   |   |   |  
+주문 완료 메시지 |   |   |   |  
+가게 상세 정보(최소 주문금액, 배달시간 등) 와이어프레임 4번 |   |   |   |  
+  |   |   |   |  
+
+</div></div></div></div></div></div></div><div style="outline: 0px; box-sizing: border-box; position: absolute; background: linear-gradient(90deg, white 0%, rgba(255, 255, 255, 0) 100%); top: 8px; bottom: 18px; left: -374px; width: 18px; z-index: 10; pointer-events: none;"></div></div></div><div data-block-id="2b39a55b-a9fa-43c0-bb17-fccc9097a7d9" class="notion-selectable notion-text-block" style="outline: 0px; box-sizing: border-box; color: rgb(55, 53, 47); font-family: ui-sans-serif, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Helvetica, &quot;Apple Color Emoji&quot;, Arial, sans-serif, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; caret-color: rgb(55, 53, 47); background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; width: 708px; max-width: 1248px; margin-top: 1px; margin-bottom: 0px;"><div style="outline: 0px; box-sizing: border-box; color: inherit; fill: inherit;"><div style="outline: 0px; box-sizing: border-box; display: flex;"><br class="Apple-interchange-newline">
